@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTS · Lluvia binaria</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+    canvas { display: block; position: fixed; inset: 0; width: 100vw; height: 100vh; }
+    #hint {
+      position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%);
+      font: 500 14px/1.2 "Consolas", "Courier New", monospace; letter-spacing: .2em;
+      color: #5f5; text-shadow: 0 0 8px #0f0; opacity: .85; pointer-events: none;
+      transition: opacity .6s ease; user-select: none;
+    }
+    #hint.oculto { opacity: 0; }
+    #version {
+      position: fixed; right: 14px; bottom: 10px; font: 11px/1 "Consolas", "Courier New", monospace;
+      color: #2a2; opacity: .55; text-decoration: none; letter-spacing: .1em;
+    }
+    #version:hover { opacity: 1; }
+  </style>
+</head>
+<body>
+  <canvas id="lienzo"></canvas>
+  <div id="hint">PRESIONA ENTER</div>
+  <a id="version" href="foto-completa.html" title="Tecla V">V · foto completa</a>
+
+  <!-- Siluetas de las 7 personas y la foto img/imagen.jpg, embebidas (base64) para que funcione también con doble clic -->
+  <script src="img/siluetas-data.js"></script>
+  <script src="img/foto-data.js"></script>
+  <script src="js/imagen-configurable.js"></script>
+  <script src="js/lluvia-binaria.js"></script>
+</body>
+</html>
